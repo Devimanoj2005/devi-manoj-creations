@@ -2,6 +2,11 @@ import { Trophy } from "lucide-react";
 import { Card } from "@/components/ui/card";
 import { useScrollReveal } from "@/hooks/useScrollReveal";
 import iitMadrasPhoto from "@/assets/certificates/iit-madras-workshop.jpeg";
+import sheBuildsAwardPhoto from "@/assets/she-builds-hackathon-award.jpeg.asset.json";
+
+const sheBuildsAwardImage = import.meta.env.DEV
+  ? new URL(sheBuildsAwardPhoto.url, "https://devi-manoj-creations.lovable.app").href
+  : sheBuildsAwardPhoto.url;
 
 const achievements = [
   {
@@ -14,6 +19,17 @@ const achievements = [
     color: "text-blue-500",
     accent: "from-blue-500 to-cyan-500",
     bgGlow: "bg-blue-500/10",
+  },
+  {
+    title: "She Builds Hackathon – 1st Prize 🥇",
+    event: "She Builds Hackathon · CSEA, SJCET Palai",
+    team: "Team Delusion",
+    description:
+      "Team Delusion earned first prize at the She Builds Hackathon, organized by CSEA at SJCET Palai. The event brought together 100+ participants across 30 teams.",
+    image: sheBuildsAwardImage,
+    color: "text-amber-500",
+    accent: "from-amber-500 to-rose-500",
+    bgGlow: "bg-amber-500/10",
   },
 ];
 

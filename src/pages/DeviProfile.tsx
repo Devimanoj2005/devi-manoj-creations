@@ -4,7 +4,7 @@ import { Button } from "@/components/ui/button";
 
 const highlights = [
   { lead: "B.Tech", rest: "student in Computer Science & Engineering" },
-  { lead: "3", rest: "internship experiences" },
+  { lead: "3+", rest: "internship experiences while still in college" },
   { lead: "2024–2028", rest: "at SJCET Palai" },
   { lead: "React + Next.js", rest: "web development" },
 ];
@@ -12,7 +12,7 @@ const highlights = [
 const DeviProfile = () => (
   <main className="min-h-screen bg-background text-foreground">
     <header className="mx-auto flex w-full max-w-7xl items-center justify-between px-5 py-5 sm:px-8 lg:px-12">
-      <Link to="/" className="text-lg font-semibold text-foreground" aria-label="Devi — home">
+      <Link to="/" className="text-lg font-semibold text-foreground" aria-label="Devi Manoj — home">
         DM<span className="text-muted-foreground">.</span>
       </Link>
       <Button variant="ghost" size="sm" asChild>
@@ -28,7 +28,7 @@ const DeviProfile = () => (
         <p className="text-xs font-medium uppercase text-muted-foreground sm:text-sm">
           Devi Manoj <span className="mx-2 text-border">·</span> Full Stack Developer
         </p>
-        <h1 className="mt-4 text-5xl font-normal leading-tight sm:text-6xl">I am Devi;</h1>
+        <h1 className="mt-4 text-5xl font-normal leading-tight sm:text-6xl">I am Devi Manoj;</h1>
 
         <div className="mt-4 space-y-1 sm:mt-6" aria-label="Highlights">
           {highlights.map(({ lead, rest }) => (
