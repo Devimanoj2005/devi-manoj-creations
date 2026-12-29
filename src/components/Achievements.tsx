@@ -1,12 +1,16 @@
-import { Trophy } from "lucide-react";
+import { Trophy, UsersRound } from "lucide-react";
 import { Card } from "@/components/ui/card";
 import { useScrollReveal } from "@/hooks/useScrollReveal";
 import iitMadrasPhoto from "@/assets/certificates/iit-madras-workshop.jpeg";
 import sheBuildsAwardPhoto from "@/assets/she-builds-hackathon-award.jpeg.asset.json";
+import mulearnAmusePhoto from "@/assets/mulearn-amuse-meetup.jpg.asset.json";
 
 const sheBuildsAwardImage = import.meta.env.DEV
   ? new URL(sheBuildsAwardPhoto.url, "https://devi-manoj-creations.lovable.app").href
   : sheBuildsAwardPhoto.url;
+const mulearnAmuseImage = import.meta.env.DEV
+  ? new URL(mulearnAmusePhoto.url, "https://devi-manoj-creations.lovable.app").href
+  : mulearnAmusePhoto.url;
 
 const achievements = [
   {
@@ -30,6 +34,18 @@ const achievements = [
     color: "text-amber-500",
     accent: "from-amber-500 to-rose-500",
     bgGlow: "bg-amber-500/10",
+  },
+  {
+    title: "MuLearn Amuse Intern Meetup",
+    event: "Technopark, Trivandrum",
+    team: "Community Participation",
+    description:
+      "Participated in the MuLearn Amuse intern meetup at Technopark, Trivandrum.",
+    image: mulearnAmuseImage,
+    icon: UsersRound,
+    color: "text-emerald-500",
+    accent: "from-emerald-500 to-teal-500",
+    bgGlow: "bg-emerald-500/10",
   },
 ];
 
@@ -76,7 +92,11 @@ const Achievements = () => {
                 <div className="p-8 flex flex-col justify-center">
                   <div className="flex items-center gap-3 mb-4">
                     <div className={`p-3 ${item.bgGlow} rounded-xl icon-hover-spin`}>
-                      <Trophy className={`h-7 w-7 ${item.color}`} />
+                      {item.icon ? (
+                        <item.icon className={`h-7 w-7 ${item.color}`} />
+                      ) : (
+                        <Trophy className={`h-7 w-7 ${item.color}`} />
+                      )}
                     </div>
                     <span
                       className={`text-xs font-bold uppercase tracking-widest bg-gradient-to-r ${item.accent} bg-clip-text text-transparent`}
